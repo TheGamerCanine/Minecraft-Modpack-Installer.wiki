@@ -17,7 +17,9 @@ Java will also need to be installed if not already, you can download that from h
 As many Linux distributions already come preinstalled with python 3, pip and java, installing the prerequisites may not be necessary. If you are unsure, you can install everything necessary to run the script with the following commands.
 ## Ubuntu/Debian
 `sudo apt install python3 python3-pip openjdk-8-jdk`
+
 `python3 dogpack.py`
 ## Arch
 `sudo packman -S python python-pip jdk-openjdk`
+
 `python3 dogpack.py`
