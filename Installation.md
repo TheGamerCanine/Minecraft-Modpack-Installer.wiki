@@ -1,4 +1,4 @@
-### **PYTHON INSTALLATION**
+### **FOR WINDOWS**
 First Python 3 needs to be installed. If it's already installed on your computer then you can skip ahead.
 Python 3 can be downloaded from here: https://www.python.org/ftp/python/3.10.4/python-3.10.4-amd64.exe
 
