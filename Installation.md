@@ -23,3 +23,10 @@ As many Linux distributions already come preinstalled with python 3, pip and jav
 `sudo packman -S python python-pip jdk-openjdk`
 
 `python3 dogpack.py`
+
+***
+
+# **Installation on MacOS**
+_**DISCLAIMER**_: _MacOS is technically supported but it's hard for me to support on account of the fact that I don't own a Mac and the extent of my testing is done through my friend streaming the program to me over Discord._
+
+The installation process on MacOS should be mostly the same as installing on Linux aside from the fact that you will need to install Python 3 externally instead of through the terminal. You can install the program by first navigating to the folder the program exists in through your terminal and executing `python3 dogpackGUI.py`
